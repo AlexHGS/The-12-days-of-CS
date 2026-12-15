@@ -1,14 +1,44 @@
 ﻿
 
+using System.Threading.Channels;
+
 namespace TwelveDaysTask
 {
     internal class Program
     {
         static void Main(string[] args)
         {
-            string[] gifts = { "partridge in a pear tree", "turtle doves", "French hens", "calling birds", "gold rings", "geese a-laying", "swans a-swimming", "maids a-milking", "ladies dancing", "lords a-leaping", "pipers piping", "drummers drumming" };
-            int day = 3;
-            Console.WriteLine($"On the {day}rd day of Christmas my true love sent to me {day} {gifts[day - 1]}");
+            string[] gifts = { "Partridge in a Pear Tree", "Turtle Doves", "French Hens", "Calling Birds", "Gold Rings", "Geese a-laying", "Swans a-swimming", "Maids a-milking", "Ladies Dancing", "Lords a-leaping", "Pipers Piping", "Drummers Drumming" };
+            Console.WriteLine("Pick a day of Christmas between 1-12");
+            int day = Convert.ToInt32(Console.ReadLine());
+            if (day == 1)
+            {
+                Console.WriteLine($"On the {day}st day of Christmas my True Love sent to me {day} {gifts[day - 1]}");
+            }
+            else if (day == 2)
+            {
+                Console.WriteLine($"On the {day}nd day of Christmas my True Love sent to me {day} {gifts[day - 1]}");
+                Console.WriteLine($"And a {gifts[day - 2]}");
+            } 
+            else if (day == 3)
+            {
+                Console.WriteLine($"On the {day}rd day of Christmas my True Love sent to me {day} {gifts[day - 1]},");
+                Console.WriteLine($"{day - 1} {gifts[day - 2]},");
+                Console.WriteLine($"And a {gifts[day - 3]}");
+            }
+            else
+            {
+                for (int i = day; i < day + day; i++)
+                {
+                    Console.WriteLine($"On the {day + day - i}th day of Christmas my True Love sent to me {day + day - i} {gifts[day + day - i - 1]}");
+                }
+            }
+
+                        
+                            
+                        
+            
+
 
             //For a given input n, output the gift given on that day
             //For a given input n, output all the gifts for a given day
