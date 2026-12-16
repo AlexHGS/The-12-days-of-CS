@@ -19,7 +19,7 @@ namespace TwelveDaysTask
             {
                 Console.WriteLine($"On the {day}nd day of Christmas my True Love sent to me {day} {gifts[day - 1]}");
                 Console.WriteLine($"And a {gifts[day - 2]}");
-            } 
+            }
             else if (day == 3)
             {
                 Console.WriteLine($"On the {day}rd day of Christmas my True Love sent to me {day} {gifts[day - 1]},");
@@ -28,12 +28,30 @@ namespace TwelveDaysTask
             }
             else
             {
-                for (int i = day; i < day + day; i++)
+                Console.WriteLine($"On the {day}th day of Christmas my True Love sent to me {day} {gifts[day - 1]},");
+                for (int i = day + 1; i < day + day - 1; i++)
                 {
-                    Console.WriteLine($"On the {day + day - i}th day of Christmas my True Love sent to me {day + day - i} {gifts[day + day - i - 1]}");
+                    Console.WriteLine($"{day + day - i} {gifts[day + day - i - 1]}");
                 }
+                Console.WriteLine("And a Partridge in a Pear Tree");
+            }
+            for (int i = 1; i < 13; i++)
+            {
+                int rnd = Random
+                Console.WriteLine($"On which day is {gifts[i - (1-10)]} given?");
+                int noDay = Convert.ToInt32(Console.ReadLine());
+                if (noDay == day)
+                {
+                    Console.WriteLine("Correct"); 
+                }
+
+            }
+                
+
             }
 
+            }
+           
                         
                             
                         
@@ -57,5 +75,5 @@ namespace TwelveDaysTask
 
 
         }
-    }
-}
+    
+
